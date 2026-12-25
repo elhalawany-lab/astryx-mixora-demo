@@ -1830,7 +1830,7 @@ body {
 .wrap { max-width: 420px; margin: 0 auto; }
 
 /* ---------- app bar + sticky theme switcher ---------- */
-.appbar { display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-2); padding-block: 2px; }
+.appbar { display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-2); padding: 8px 12px 2px; }
 .brand { display: flex; align-items: center; gap: var(--spacing-2); min-width: 0; }
 .mark {
   inline-size: 28px; block-size: 28px; flex: none;
@@ -1846,11 +1846,9 @@ body {
 
 .bar {
   position: sticky; top: 0; z-index: 20;
-  align-self: stretch; min-inline-size: 0;
   background: var(--color-background-body);
   border-block-end: var(--border-width) solid var(--color-border);
-  margin-inline: calc(-1 * var(--spacing-3));
-  padding: 8px var(--spacing-3);
+  padding: 8px 12px;
   transition: background-color .16s linear, border-color .16s linear;
 }
 .skins { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
@@ -1902,6 +1900,7 @@ html[data-mode="dark"] .mode-chip .sun { display: none; }
 
 /* ---------- page ---------- */
 .page { padding: var(--spacing-3) var(--spacing-3) var(--spacing-8); display: flex; flex-direction: column; gap: var(--spacing-3); }
+.wrap { display: block; }
 
 .banner {
   display: flex; align-items: flex-start; gap: var(--spacing-2);
@@ -2011,7 +2010,6 @@ html[data-mode="dark"] .mode-chip .sun { display: none; }
 </head>
 <body>
 <div class="wrap">
-
     <header class="appbar">
       <div class="brand">
         <div class="mark" aria-hidden="true">M</div>
@@ -2036,6 +2034,7 @@ html[data-mode="dark"] .mode-chip .sun { display: none; }
           <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"></path></svg>
         </button>
       </div>
+
     </div>
 
   <main class="page">
